@@ -1,0 +1,90 @@
+.mast {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.mast-inner {
+  display: flex;
+  min-height: var(--mast-height);
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand,
+.company-nav {
+  display: flex;
+  align-items: center;
+}
+
+.brand {
+  gap: 12px;
+  width: fit-content;
+  white-space: nowrap;
+}
+
+.brand-mark {
+  color-scheme: only light;
+}
+
+.brand .wordmark {
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: -.045em;
+}
+
+.brand-cn {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.company-nav {
+  gap: clamp(18px, 2.5vw, 36px);
+  font-size: 14px;
+}
+
+.mast a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+@media (max-width: 680px) {
+  :root {
+    --mast-height: 64px;
+  }
+
+  .brand {
+    gap: 6px;
+  }
+
+  .brand-mark {
+    width: 24px;
+    height: 24px;
+  }
+
+  .brand .wordmark {
+    font-size: 24px;
+  }
+
+  .brand-cn,
+  .company-nav {
+    font-size: 13px;
+  }
+
+  .company-nav {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 359px) {
+  .mast-inner {
+    gap: 6px;
+    padding-inline: 14px;
+  }
+
+  .company-nav {
+    gap: 6px;
+  }
+}

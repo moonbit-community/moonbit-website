@@ -1,0 +1,8 @@
+# Local design drafts, screenshots, and generators
+/lunar-comparison-*/
+/.local-art/
+
+# Local filesystem metadata and Python caches
+.DS_Store
+__pycache__/
+*.pyc
